@@ -70,4 +70,19 @@ The app allows authenticated users to manage tasks, with access controlled by us
    ```
 
 
+## Sample Credentials (Roles: Admin, Manager, User)
 
+### Admin
+
+- **Username**: `prince12846sharma`
+- **Password**: `asdfghjkl`
+
+### Manager
+
+- **Username**: `prince12847sharma`
+- **Password**: `asdfghjkl`
+
+### User
+
+- **Username**: `prince12845sharma`
+- **Password**: `asdfghjkl`
